@@ -1,0 +1,159 @@
+*{
+    margin:0px;
+    padding:0px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    border: 8px solid  chartreuse;
+    background-image: url(https://tse4.mm.bing.net/th?id=OIP.xddyM5Z5llwe5nz0xAnhvAHaD_&pid=Api&P=0&h=180);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#top{
+    display: flex;
+    flex-direction: row;
+    color: white;
+    
+}
+
+#heading1{
+    height:150px;
+    width:350px;
+    border: 4px solid red;
+    background-color: black;
+    border-radius: 30px;
+    font-size: 32px;
+    padding-left:10px;
+    padding-top:20px;
+    margin: 20px;
+    box-sizing: border-box;
+    margin-right: 70px;
+}
+#heading2{
+    height:100px;
+    width:500px;
+    border: 4px solid red;
+    background-color: black;
+    border-radius: 30px;
+    font-size: 32px;
+    padding-left:10px;
+    padding-top:50px;
+    margin-top: 30px;
+    text-align: center;
+    box-sizing: border-box;
+    margin-right: 70px;
+    
+}
+#heading3{
+    height:180px;
+    width:400px;
+    border: 4px solid red;
+    background-color: black;
+    border-radius: 30px;
+    font-size: 28px;
+    padding-left:10px;
+    padding-top:30px;
+    margin: 20px;
+    text-align: center;
+    box-sizing: border-box;
+    line-height: 40px;
+}
+#middle{
+    display: flex;
+    flex-direction: row;
+}
+
+#offer{
+    border: 6px solid gray;
+    border-radius: 50%;
+    height:400px;
+    width:400px;
+    padding: 10px;
+    background-color: cadetblue;
+    position:relative;
+    top:250px;
+    
+}
+h2{
+    text-decoration: underline;
+    text-align: center;
+    position: relative;
+    top: 150px;
+    color: black;
+    line-height: 35px;
+}
+
+
+#form{
+    border: 6px dashed red;
+    width:500px;
+    height:800px;
+    color:red;
+    text-align: center;
+    
+    font-weight: 400;
+    
+}
+#text{
+    font-size: 18px;
+}
+#headingforregister{
+    text-align: center;
+    color:red;
+    padding: 20px;
+    
+    font-family: 'Times New Roman', Times, serif;
+}
+.Menu{
+    color:white;
+    height:100px;
+    width:500px;
+    border: 4px solid red;
+    background-color: black;
+    border-radius: 30px;
+    font-size: 32px;
+    padding-left:10px;
+    padding-top:20px;
+    margin: 20px;
+    box-sizing: border-box;
+    margin-left: 30%;
+    display: flex;
+    justify-content: center;
+}
+
+#last{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    color: darkblue;
+    text-align: center;
+
+}
+h1{
+    color:darkblue;
+    padding: 25px;
+
+}
+ul{
+    list-style-position: inside;
+   
+}
+li{
+    padding-left: 100px ;
+    text-align: left;
+}
+.menucontainer{
+    font-size: 20px;
+    margin-left: 20px;
+    margin-right: 50px;
+    margin-top: 50px;
+    border-radius:30px;
+    color:darkblue;
+    height:300px;
+    width:400px;
+    border: 2px solid green;
+    background-color: aqua;
+    
+
+}
